@@ -15,17 +15,17 @@ jobs:
       with:
         python-version: '3.12'
 
-    - name Test 1 - Ten numbers
-      run: | 
+    - name: Test 1 - Ten numbers
+      run: |
         python3 find_lowest_number.py test_data/test1_input.txt actual.txt
         diff actual.txt test_data/test1_expected.txt
 
-    - name Test 2 - One numbers
-      run: | 
+    - name: Test 2 - One numbers
+      run: |
         python3 find_lowest_number.py test_data/test2_input.txt actual.txt
         diff actual.txt test_data/test2_expected.txt  
 
-    - name Test 3 - Empty file
+    - name: Test 3 - Empty file
       run: | 
         python3 find_lowest_number.py test_data/test3_input.txt actual.txt
-        diff actual.txt test_data/test3_expected.txt   
+        diff actual.txt test_data/test3_expected.txt
